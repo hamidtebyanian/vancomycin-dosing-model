@@ -1,2 +1,5 @@
 # vancomycin-dosing-model
 Simulation and visualisation of vancomycin dosing, therapeutic drug monitoring, and renal function adjustment in a clinical case context (68-year-old with diabetic foot infection and CKD3).
+This repository contains a Python implementation of a simplified vancomycin dosing and monitoring model. It encodes standard clinical rules for weight-based loading, Cockcroft–Gault renal function estimation, banded maintenance dosing, infusion-rate limits, and trough monitoring. The code generates synthetic patient cohorts with realistic demographics and lab values, calculates vancomycin pharmacokinetics using a one-compartment infusion model, and produces visualisations of trough distributions, AUC_24 distributions, target attainment by renal function, and dosing surfaces across creatinine clearance and daily dose.
+
+Included is a worked example for a 68-year-old man with type 2 diabetes and CKD stage 3 presenting with a moderate diabetic foot infection, demonstrating how the model predicts his initial regimen and where adjustments should be considered based on first trough measurement.
